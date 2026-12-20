@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2301-match-substring-after-replacement) |
@@ -109,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
