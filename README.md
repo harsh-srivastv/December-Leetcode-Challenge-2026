@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2262-total-appeal-of-a-string) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2256-minimum-average-difference) |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2301-match-substring-after-replacement) |
@@ -143,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harsh-srivastv/December-Leetcode-Challenge-2026/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
